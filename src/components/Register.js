@@ -9,7 +9,17 @@ export default function Register() {
       <div className="register-card">
         <h2>Crear cuenta</h2>
         <p className="register-sub">Usa tu correo institucional para unirte al foro de estudiantes.</p>
-        <form onSubmit={(e) => { e.preventDefault(); alert('Registro simulado.'); window.location.hash = '#/'; }}>
+        <form onSubmit={(e) => {
+            e.preventDefault();
+            const name = (e.target.name.value || '').trim();
+            const email = (e.target.email.value || '').trim();
+            // Save user info to localStorage so header can greet by name
+            localStorage.setItem('sf_logged', '1');
+            localStorage.setItem('sf_user', name || (email.split('@')[0] || 'Usuario'));
+            localStorage.setItem('sf_user_email', email);
+            window.dispatchEvent(new Event('sf-login'));
+            window.location.hash = '#/';
+          }}>
           <label>
             Nombre completo
             <input name="name" type="text" required placeholder="Ej. Juan Pérez" />

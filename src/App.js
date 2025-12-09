@@ -10,6 +10,9 @@ import Register from './components/Register';
 import Login from './components/Login';
 import Rules from './components/Rules';
 import React, { useCallback, useEffect, useState } from 'react';
+import Topic from './components/Topic';
+import Profile from './components/Profile';
+import EditProfile from './components/EditProfile';
 
 function App() {
   const imageUrl = process.env.PUBLIC_URL + '/images/SportsForum.jpeg';
@@ -39,6 +42,9 @@ function App() {
       {route === '/register' && <Register />}
       {route === '/login' && <Login />}
       {route === '/rules' && <Rules />}
+      {route === '/profile' && <Profile />}
+      {route === '/profile/edit' && <EditProfile />}
+      {route.startsWith('/topic/') && <Topic />}
     </div>
   );
 }
