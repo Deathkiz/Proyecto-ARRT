@@ -1,11 +1,62 @@
+/* Use local Inter font included in src so webpack will bundle it */
+@font-face {
+  font-family: 'InterLocal';
+  src: url('./assets/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'InterLocal';
+  src: url('./assets/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  font-family: 'InterLocal', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+/* Improve text rendering and smoothing across browsers */
+html, body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-feature-settings: "liga" 1, "kern" 1;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+/* sensible default weights for better rendering */
+body { font-weight: 400; }
+h1, h2, h3, h4, h5, h6 { font-weight: 700; -webkit-font-smoothing: antialiased; }
+button, input, textarea { -webkit-font-smoothing: antialiased; }
+
+/* Typographic tuning for smoother appearance */
+html { font-size: 16px; }
+body {
+  font-size: 1rem; /* 16px */
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 { font-size: 2.25rem; line-height: 1.15; letter-spacing: -0.02em; }
+h2 { font-size: 1.75rem; line-height: 1.2; }
+h3 { font-size: 1.25rem; line-height: 1.3; }
+h4, h5, h6 { line-height: 1.3; }
+
+/* Forms and buttons */
+button, .btn { font-weight: 600; letter-spacing: -0.01em; }
+input, textarea, .search { font-size: 0.95rem; }
+
+/* Slight negative tracking on small caps-like text for crispness */
+.meta, .comment-meta, .popular-meta, .quick-access { letter-spacing: -0.005em; }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
