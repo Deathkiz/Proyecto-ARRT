@@ -1,70 +1,92 @@
-# Getting Started with Create React App
+📘 Foro Universitario de Deportes — Arte, Ciencia y Tecnología
+📖 Descripción del Proyecto
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este proyecto ha sido desarrollado en el marco de la asignatura Arte, Ciencia y Tecnología, y tiene como objetivo crear un foro universitario enfocado en temas deportivos.
 
-## Available Scripts
+La plataforma busca ofrecer un espacio digital donde los estudiantes puedan compartir opiniones, experiencias, inquietudes y discusiones relacionadas con el deporte dentro de la Universidad.
 
-In the project directory, you can run:
+Además, este foro pretende fomentar la participación estudiantil, impulsar el interés por la actividad física y contribuir al mejoramiento del rendimiento académico y deportivo, brindando un medio de escucha y expresión en un ámbito que suele estar subvalorado dentro de la comunidad académica.
 
-### `npm start`
+🚀 Características principales
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Interfaz amigable para la publicación y lectura de comentarios.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Sección de normas del foro para fomentar la convivencia digital.
 
-### `npm test`
+Registro mediante correo institucional.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Navegación simple, moderna y responsiva.
 
-### `npm run build`
+Proyecto estructurado en React con componentes organizados.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🛠️ Tecnologías utilizadas
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+React.js
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+JavaScript (ES6+)
 
-### `npm run eject`
+HTML5 / CSS3
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Node.js + npm
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+React Router (si aplica)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+📦 Instalación y ejecución del proyecto
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Sigue estos pasos para ejecutar el proyecto localmente desde GitHub, Visual Studio Code, WebStorm, o cualquier otro IDE:
 
-## Learn More
+🔽 1. Clonar el repositorio
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Abre tu terminal o consola y ejecuta:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+git clone https://github.com/tu-usuario/tu-repositorio.git
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Luego entra al directorio del proyecto:
 
-### Analyzing the Bundle Size
+cd tu-repositorio
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+📁 2. Instalar dependencias
 
-### Making a Progressive Web App
+Ejecuta:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+npm install
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Esto generará la carpeta node_modules y descargará todas las dependencias necesarias.
 
-### Deployment
+▶️ 3. Ejecutar el proyecto en modo desarrollo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Usa:
 
-### `npm run build` fails to minify
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+Esto abrirá la aplicación en tu navegador en:
+
+http://localhost:3000/
+
+🏗️ 4. Crear una compilación optimizada (opcional)
+
+Si necesitas generar una versión lista para producción:
+
+npm run build
+
+📂 Estructura del proyecto (resumen)
+src/
+ ├─ components/
+ ├─ pages/
+ ├─ App.js
+ ├─ index.js
+public/
+README.md
+package.json
+
+🤝 Contribuciones
+
+Las contribuciones, sugerencias y mejoras son bienvenidas.
+Puedes abrir un Issue o enviar un Pull Request directamente desde GitHub.
+
+📄 Licencia
+
+Este proyecto es de uso académico y forma parte del desarrollo estudiantil en la Universidad. Se rige por los lineamientos de la asignatura Arte, Ciencia y Tecnología.
